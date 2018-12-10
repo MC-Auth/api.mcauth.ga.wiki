@@ -1,5 +1,7 @@
 # Authentication Flow
 
+![](https://i.imgur.com/5HlcY3u.jpg)
+
 ## 1. Start an authentication request via the API
 ```
 POST https://api.mcauth.ga/auth/start
